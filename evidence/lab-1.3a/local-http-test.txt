@@ -1,0 +1,16 @@
+﻿Lab 1.3A - Positive HTTP Test
+
+Command: curl http://127.0.0.1:8000/
+
+Actual response:
+Cybersecurity lab: local service operational
+
+Corroborating server log:
+"GET / HTTP/1.1" 200 -
+
+Finding:
+The local HTTP request was successfully processed.
+
+Result: PASS
+
+Unnecessary timestamp information omitted.

@@ -1,0 +1,24 @@
+﻿# Credentials and local environment configuration
+.env
+.env.*
+!.env.example
+credentials.json
+secrets/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Unsanitized local evidence
+private-evidence/
+raw-logs/
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Operating system files
+Thumbs.db
+.DS_Store

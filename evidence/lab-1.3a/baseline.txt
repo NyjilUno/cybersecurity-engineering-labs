@@ -1,0 +1,14 @@
+﻿Lab 1.3A - Baseline Inspection
+
+Command: ss -tuln
+
+Observed services:
+TCP: 22, 53
+UDP: 53, 68
+
+Relevant finding:
+No TCP listener on port 8000 was observed before deployment.
+
+Result: PASS
+
+Evidence summary derived from the original terminal output.

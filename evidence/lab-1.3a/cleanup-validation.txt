@@ -1,0 +1,17 @@
+﻿Lab 1.3A - Post-Cleanup Validation
+
+Action:
+Stopped the Python HTTP server with Ctrl+C.
+
+Command: ss -tuln
+
+Observed remaining services:
+TCP: 22, 53
+UDP: 53, 68
+
+Finding:
+No TCP listener on port 8000 was observed after stopping the application.
+
+Result: PASS
+
+Evidence summary derived from the original terminal output.

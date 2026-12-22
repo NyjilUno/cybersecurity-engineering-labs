@@ -1,0 +1,15 @@
+﻿Lab 1.3A - Socket Inspection
+
+Command: sudo ss -tulnp
+
+Relevant terminal output (selected fields):
+
+tcp LISTEN 0 5 127.0.0.1:8000 0.0.0.0:*
+users:(("python3",pid=5897,fd=3))
+
+Finding:
+The Python process is listening exclusively on the observed IPv4 loopback endpoint.
+
+Result: PASS
+
+Unrelated socket entries omitted.

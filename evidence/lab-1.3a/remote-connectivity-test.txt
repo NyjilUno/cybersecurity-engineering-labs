@@ -1,0 +1,20 @@
+﻿Lab 1.3A - Negative Connectivity Test
+
+Command:
+Test-NetConnection -ComputerName <VM_IP> -Port 8000
+
+Actual output (sanitized excerpt):
+
+RemoteAddress    : <VM_IP>
+RemotePort       : 8000
+InterfaceAlias   : VMware Network Adapter VMnet8
+SourceAddress    : <WINDOWS_HOST_IP>
+PingSucceeded    : True
+TcpTestSucceeded : False
+
+Finding:
+The host responded to ICMP, but the TCP connection to port 8000 failed.
+
+Result: PASS
+
+Private network addresses redacted.
